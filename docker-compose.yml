@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: routeq
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:////app/data/lmd.db
+      - WEIGHT_DISTANCE=1.0
+      - WEIGHT_TIME=0.5
+      - WEIGHT_COST=1.0
+      - WEIGHT_LATENESS=5.0
+      - WEIGHT_UNSERVED=500.0
+      - WEIGHT_DISRUPTION=20.0
+      - OR_TOOLS_TIME_LIMIT_SECONDS=10
+      - DEFAULT_QUANTUM_BACKEND=qiskit_aer_statevector
+    volumes:
+      - lmd_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  lmd_data:

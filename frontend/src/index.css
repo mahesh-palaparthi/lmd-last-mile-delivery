@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    --scrollbar-thumb: #545d52;
+    --scrollbar-track: #1d2923;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  }
+
+  body {
+    @apply bg-slate-950 text-slate-100 font-sans;
+    min-width: 320px;
+    min-height: 100vh;
+    background-image: radial-gradient(ellipse at 15% 0%, rgba(93, 128, 83, 0.09), transparent 38%);
+  }
+
+  :focus-visible {
+    outline: 2px solid #a7c79b;
+    outline-offset: 2px;
+  }
+}
+
+/* Native modal dialog containment & backdrop */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(4px);
+}
+
+/* Legacy fallback for browsers without standard scrollbar-color */
+@supports not (scrollbar-color: auto) {
+  :root,
+  * {
+    scrollbar-width: auto;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #71786c;
+  }
+}
+
+/* Leaflet dark styling */
+.leaflet-container {
+  background: #121b17 !important;
+  font-family: inherit;
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: #1d2923 !important;
+  color: #f4f3ec !important;
+  border: 1px solid #3b463d;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}

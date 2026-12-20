@@ -108,8 +108,8 @@ export const RouteMap: React.FC<RouteMapProps> = ({
     );
   }
 
-  // Depot coordinate default: San Francisco
-  const depotCenter: [number, number] = [37.7749, -122.4194];
+  // Central depot in Vijayawada
+  const depotCenter: [number, number] = [16.5080, 80.6188];
 
   // Filter routes if a vehicle is selected
   const activeRoutes = selectedVehicleId
@@ -141,7 +141,7 @@ export const RouteMap: React.FC<RouteMapProps> = ({
             <div className="p-1">
               <span className="text-xs font-semibold text-rose-400 uppercase tracking-wider">Central Depot</span>
               <h4 className="text-sm font-bold text-slate-100">Distribution Hub</h4>
-              <p className="text-xs text-slate-400 mt-1">1000 16th St, San Francisco, CA</p>
+              <p className="text-xs text-slate-400 mt-1">Benz Circle, Vijayawada, Andhra Pradesh</p>
               <div className="text-xs text-slate-300 mt-2">Active Fleet: {routes.length} Vehicles</div>
             </div>
           </Popup>

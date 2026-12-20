@@ -157,7 +157,7 @@ export const DisruptionModal: React.FC<DisruptionModalProps> = ({
                       type="text"
                       value={comment}
                       onChange={(e) => setComment(e.target.value)}
-                      placeholder="e.g., Approved dynamic re-routing via SOMA corridor"
+                      placeholder="e.g., Approved dynamic re-routing via Benz Circle"
                       className="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500"
                     />
                   </div>

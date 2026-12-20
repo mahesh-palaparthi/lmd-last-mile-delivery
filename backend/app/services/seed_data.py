@@ -1,11 +1,11 @@
 from typing import List, Dict, Any
 
-# Central Distribution Depot in San Francisco (SOMA / Mission border)
+# Central Distribution Depot in Vijayawada
 DEFAULT_DEPOT = {
-    "latitude": 37.7749,
-    "longitude": -122.4194,
-    "name": "Central San Francisco Distribution Hub",
-    "address": "1000 16th St, San Francisco, CA"
+    "latitude": 16.5080,
+    "longitude": 80.6188,
+    "name": "Vijayawada Central Distribution Hub",
+    "address": "Benz Circle, Vijayawada, Andhra Pradesh"
 }
 
 # Vehicles
@@ -60,38 +60,38 @@ DEFAULT_VEHICLES: List[Dict[str, Any]] = [
     }
 ]
 
-# 30 Realistic customer orders spread across SF neighborhoods
+# 30 realistic customer orders across Vijayawada
 DEFAULT_ORDERS: List[Dict[str, Any]] = [
-    {"id": "ORD-001", "customer_name": "Embarcadero Tech Labs", "address": "1 Market St, Financial Dist", "latitude": 37.7942, "longitude": -122.3951, "demand": 4.0, "priority": "high", "time_window_start": 30, "time_window_end": 180, "service_duration": 12},
-    {"id": "ORD-002", "customer_name": "Chinatown Medical Supply", "address": "750 Grant Ave, Chinatown", "latitude": 37.7925, "longitude": -122.4065, "demand": 3.0, "priority": "urgent", "time_window_start": 45, "time_window_end": 150, "service_duration": 10},
-    {"id": "ORD-003", "customer_name": "North Beach Roasters", "address": "1420 Stockton St, North Beach", "latitude": 37.7997, "longitude": -122.4087, "demand": 5.0, "priority": "normal", "time_window_start": 60, "time_window_end": 240, "service_duration": 15},
-    {"id": "ORD-004", "customer_name": "Fisherman's Wharf Marine", "address": "2801 Leavenworth St", "latitude": 37.8080, "longitude": -122.4175, "demand": 6.0, "priority": "normal", "time_window_start": 90, "time_window_end": 280, "service_duration": 10},
-    {"id": "ORD-005", "customer_name": "Marina Green Organics", "address": "2050 Chestnut St, Marina", "latitude": 37.8005, "longitude": -122.4370, "demand": 4.5, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
-    {"id": "ORD-006", "customer_name": "Presidio Research Inst", "address": "103 Montgomery St, Presidio", "latitude": 37.7989, "longitude": -122.4560, "demand": 2.0, "priority": "high", "time_window_start": 120, "time_window_end": 300, "service_duration": 15},
-    {"id": "ORD-007", "customer_name": "Pacific Heights Books", "address": "2400 Fillmore St, Pacific Hts", "latitude": 37.7895, "longitude": -122.4342, "demand": 3.5, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
-    {"id": "ORD-008", "customer_name": "Japantown Craft Supplies", "address": "1737 Post St, Japantown", "latitude": 37.7853, "longitude": -122.4300, "demand": 4.0, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
-    {"id": "ORD-009", "customer_name": "Civic Center Law Archive", "address": "400 McAllister St, Civic Ctr", "latitude": 37.7808, "longitude": -122.4190, "demand": 5.5, "priority": "high", "time_window_start": 30, "time_window_end": 210, "service_duration": 15},
-    {"id": "ORD-010", "customer_name": "Hayes Valley Design Co", "address": "450 Hayes St, Hayes Valley", "latitude": 37.7766, "longitude": -122.4248, "demand": 3.0, "priority": "normal", "time_window_start": 60, "time_window_end": 320, "service_duration": 10},
-    {"id": "ORD-011", "customer_name": "Mission Dolores Bakery", "address": "500 Valencia St, Mission", "latitude": 37.7645, "longitude": -122.4220, "demand": 6.0, "priority": "urgent", "time_window_start": 15, "time_window_end": 120, "service_duration": 10},
-    {"id": "ORD-012", "customer_name": "Castro Community Center", "address": "440 Castro St, Castro", "latitude": 37.7610, "longitude": -122.4350, "demand": 2.5, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
-    {"id": "ORD-013", "customer_name": "Noe Valley Apothecary", "address": "3900 24th St, Noe Valley", "latitude": 37.7515, "longitude": -122.4320, "demand": 3.0, "priority": "normal", "time_window_start": 120, "time_window_end": 380, "service_duration": 10},
-    {"id": "ORD-014", "customer_name": "Twin Peaks Observatory", "address": "Christmas Tree Point Rd", "latitude": 37.7544, "longitude": -122.4465, "demand": 1.5, "priority": "normal", "time_window_start": 150, "time_window_end": 420, "service_duration": 12},
-    {"id": "ORD-015", "customer_name": "Inner Sunset Hardware", "address": "1230 9th Ave, Sunset", "latitude": 37.7650, "longitude": -122.4660, "demand": 7.0, "priority": "normal", "time_window_start": 120, "time_window_end": 400, "service_duration": 15},
-    {"id": "ORD-016", "customer_name": "Golden Gate Park Pavilion", "address": "Music Concourse Dr", "latitude": 37.7715, "longitude": -122.4680, "demand": 4.0, "priority": "normal", "time_window_start": 90, "time_window_end": 300, "service_duration": 10},
-    {"id": "ORD-017", "customer_name": "Richmond District Clinic", "address": "4100 Geary Blvd, Richmond", "latitude": 37.7810, "longitude": -122.4635, "demand": 3.5, "priority": "urgent", "time_window_start": 45, "time_window_end": 180, "service_duration": 12},
-    {"id": "ORD-018", "customer_name": "Ocean Beach Surf Shack", "address": "700 Great Hwy, Ocean Beach", "latitude": 37.7735, "longitude": -122.5100, "demand": 5.0, "priority": "normal", "time_window_start": 180, "time_window_end": 450, "service_duration": 10},
-    {"id": "ORD-019", "customer_name": "Stonestown Tech Center", "address": "3251 20th Ave, Stonestown", "latitude": 37.7275, "longitude": -122.4770, "demand": 6.5, "priority": "normal", "time_window_start": 150, "time_window_end": 420, "service_duration": 15},
-    {"id": "ORD-020", "customer_name": "Glen Park Artisan Goods", "address": "2833 Diamond St, Glen Park", "latitude": 37.7335, "longitude": -122.4340, "demand": 2.0, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
-    {"id": "ORD-021", "customer_name": "Bernal Heights Studio", "address": "450 Cortland Ave, Bernal Hts", "latitude": 37.7390, "longitude": -122.4170, "demand": 3.5, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
-    {"id": "ORD-022", "customer_name": "Potrero Hill BioTech", "address": "1700 17th St, Potrero Hill", "latitude": 37.7635, "longitude": -122.3995, "demand": 5.0, "priority": "high", "time_window_start": 30, "time_window_end": 200, "service_duration": 15},
-    {"id": "ORD-023", "customer_name": "Dogpatch Industrial Supply", "address": "900 Illinois St, Dogpatch", "latitude": 37.7590, "longitude": -122.3885, "demand": 8.0, "priority": "normal", "time_window_start": 60, "time_window_end": 320, "service_duration": 20},
-    {"id": "ORD-024", "customer_name": "Mission Bay Medical Hub", "address": "1500 Owens St, Mission Bay", "latitude": 37.7680, "longitude": -122.3930, "demand": 4.0, "priority": "urgent", "time_window_start": 30, "time_window_end": 160, "service_duration": 10},
-    {"id": "ORD-025", "customer_name": "SOMA Digital Media", "address": "550 Howard St, SOMA", "latitude": 37.7885, "longitude": -122.3975, "demand": 3.0, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
-    {"id": "ORD-026", "customer_name": "Union Square Luxury Goods", "address": "333 Post St, Union Sq", "latitude": 37.7882, "longitude": -122.4075, "demand": 2.5, "priority": "high", "time_window_start": 60, "time_window_end": 240, "service_duration": 12},
-    {"id": "ORD-027", "customer_name": "Nob Hill Hotel Catering", "address": "999 California St, Nob Hill", "latitude": 37.7920, "longitude": -122.4110, "demand": 7.0, "priority": "urgent", "time_window_start": 30, "time_window_end": 140, "service_duration": 15},
-    {"id": "ORD-028", "customer_name": "Russian Hill Wine Co", "address": "2100 Polk St, Russian Hill", "latitude": 37.7975, "longitude": -122.4215, "demand": 4.0, "priority": "normal", "time_window_start": 120, "time_window_end": 390, "service_duration": 10},
-    {"id": "ORD-029", "customer_name": "Telegraph Hill Arts", "address": "270 Greenwich St", "latitude": 37.8015, "longitude": -122.4045, "demand": 2.0, "priority": "normal", "time_window_start": 90, "time_window_end": 330, "service_duration": 10},
-    {"id": "ORD-030", "customer_name": "Bayview Green Energy", "address": "3800 3rd St, Bayview", "latitude": 37.7420, "longitude": -122.3880, "demand": 6.0, "priority": "normal", "time_window_start": 120, "time_window_end": 420, "service_duration": 15}
+    {"id": "ORD-001", "customer_name": "PVP Square Retail", "address": "PVP Square, Mogalrajpuram", "latitude": 16.5121, "longitude": 80.6463, "demand": 4.0, "priority": "high", "time_window_start": 30, "time_window_end": 180, "service_duration": 12},
+    {"id": "ORD-002", "customer_name": "Andhra Hospitals", "address": "Bharathi Nagar, Vijayawada", "latitude": 16.5066, "longitude": 80.6399, "demand": 3.0, "priority": "urgent", "time_window_start": 45, "time_window_end": 150, "service_duration": 10},
+    {"id": "ORD-003", "customer_name": "Leela Mahal Pharmacy", "address": "Suryaraopet, Vijayawada", "latitude": 16.5095, "longitude": 80.6312, "demand": 5.0, "priority": "normal", "time_window_start": 60, "time_window_end": 240, "service_duration": 15},
+    {"id": "ORD-004", "customer_name": "Besant Road Book Store", "address": "Besant Road, Vijayawada", "latitude": 16.5177, "longitude": 80.6268, "demand": 6.0, "priority": "normal", "time_window_start": 90, "time_window_end": 280, "service_duration": 10},
+    {"id": "ORD-005", "customer_name": "MG Road Organics", "address": "MG Road, Labbipet", "latitude": 16.5069, "longitude": 80.6484, "demand": 4.5, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
+    {"id": "ORD-006", "customer_name": "Kanaka Durga Institute", "address": "Governorpet, Vijayawada", "latitude": 16.5148, "longitude": 80.6135, "demand": 2.0, "priority": "high", "time_window_start": 120, "time_window_end": 300, "service_duration": 15},
+    {"id": "ORD-007", "customer_name": "Patamata Grocers", "address": "Patamata, Vijayawada", "latitude": 16.5001, "longitude": 80.6594, "demand": 3.5, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
+    {"id": "ORD-008", "customer_name": "Benz Circle Supplies", "address": "Benz Circle, Vijayawada", "latitude": 16.4997, "longitude": 80.6570, "demand": 4.0, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
+    {"id": "ORD-009", "customer_name": "Railway Station Archive", "address": "Railway Station Road, Vijayawada", "latitude": 16.5198, "longitude": 80.6198, "demand": 5.5, "priority": "high", "time_window_start": 30, "time_window_end": 210, "service_duration": 15},
+    {"id": "ORD-010", "customer_name": "Gandhi Nagar Market", "address": "Gandhi Nagar, Vijayawada", "latitude": 16.4878, "longitude": 80.6387, "demand": 3.0, "priority": "normal", "time_window_start": 60, "time_window_end": 320, "service_duration": 10},
+    {"id": "ORD-011", "customer_name": "Poranki Fresh Foods", "address": "Poranki, Vijayawada", "latitude": 16.4731, "longitude": 80.6910, "demand": 6.0, "priority": "urgent", "time_window_start": 15, "time_window_end": 120, "service_duration": 10},
+    {"id": "ORD-012", "customer_name": "Tadigadapa Community Center", "address": "Tadigadapa, Vijayawada", "latitude": 16.4688, "longitude": 80.6996, "demand": 2.5, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
+    {"id": "ORD-013", "customer_name": "Kankipadu Medicals", "address": "Kankipadu, Vijayawada", "latitude": 16.4475, "longitude": 80.7328, "demand": 3.0, "priority": "normal", "time_window_start": 120, "time_window_end": 380, "service_duration": 10},
+    {"id": "ORD-014", "customer_name": "Gunadala Matha Clinic", "address": "Gunadala, Vijayawada", "latitude": 16.5284, "longitude": 80.6798, "demand": 1.5, "priority": "normal", "time_window_start": 150, "time_window_end": 420, "service_duration": 12},
+    {"id": "ORD-015", "customer_name": "Krishna Lanka Hardware", "address": "Krishna Lanka, Vijayawada", "latitude": 16.5316, "longitude": 80.6027, "demand": 7.0, "priority": "normal", "time_window_start": 120, "time_window_end": 400, "service_duration": 15},
+    {"id": "ORD-016", "customer_name": "Prakash Nagar Foods", "address": "Prakash Nagar, Vijayawada", "latitude": 16.5214, "longitude": 80.6495, "demand": 4.0, "priority": "normal", "time_window_start": 90, "time_window_end": 300, "service_duration": 10},
+    {"id": "ORD-017", "customer_name": "Kedareswarapet Clinic", "address": "Kedareswarapet, Vijayawada", "latitude": 16.5360, "longitude": 80.6218, "demand": 3.5, "priority": "urgent", "time_window_start": 45, "time_window_end": 180, "service_duration": 12},
+    {"id": "ORD-018", "customer_name": "Rajiv Nagar Services", "address": "Rajiv Nagar, Vijayawada", "latitude": 16.4992, "longitude": 80.6827, "demand": 5.0, "priority": "normal", "time_window_start": 180, "time_window_end": 450, "service_duration": 10},
+    {"id": "ORD-019", "customer_name": "Enikepadu Tech Park", "address": "Enikepadu, Vijayawada", "latitude": 16.5538, "longitude": 80.6634, "demand": 6.5, "priority": "normal", "time_window_start": 150, "time_window_end": 420, "service_duration": 15},
+    {"id": "ORD-020", "customer_name": "Nuzividu Road Traders", "address": "Nuzividu Road, Vijayawada", "latitude": 16.5591, "longitude": 80.6082, "demand": 2.0, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
+    {"id": "ORD-021", "customer_name": "Ajit Singh Nagar Store", "address": "Ajit Singh Nagar, Vijayawada", "latitude": 16.5447, "longitude": 80.6944, "demand": 3.5, "priority": "normal", "time_window_start": 60, "time_window_end": 300, "service_duration": 10},
+    {"id": "ORD-022", "customer_name": "Auto Nagar BioTech", "address": "Auto Nagar, Vijayawada", "latitude": 16.4885, "longitude": 80.7141, "demand": 5.0, "priority": "high", "time_window_start": 30, "time_window_end": 200, "service_duration": 15},
+    {"id": "ORD-023", "customer_name": "Ibrahimpatnam Industrial Supply", "address": "Ibrahimpatnam, Vijayawada", "latitude": 16.5809, "longitude": 80.5218, "demand": 8.0, "priority": "normal", "time_window_start": 60, "time_window_end": 320, "service_duration": 20},
+    {"id": "ORD-024", "customer_name": "Gannavaram Medical Hub", "address": "Gannavaram, Vijayawada", "latitude": 16.5400, "longitude": 80.8028, "demand": 4.0, "priority": "urgent", "time_window_start": 30, "time_window_end": 160, "service_duration": 10},
+    {"id": "ORD-025", "customer_name": "Vambay Colony Digital Services", "address": "Vambay Colony, Vijayawada", "latitude": 16.4935, "longitude": 80.6197, "demand": 3.0, "priority": "normal", "time_window_start": 90, "time_window_end": 360, "service_duration": 10},
+    {"id": "ORD-026", "customer_name": "One Town Luxury Goods", "address": "One Town, Vijayawada", "latitude": 16.5228, "longitude": 80.6111, "demand": 2.5, "priority": "high", "time_window_start": 60, "time_window_end": 240, "service_duration": 12},
+    {"id": "ORD-027", "customer_name": "Siddhartha Nagar Catering", "address": "Siddhartha Nagar, Vijayawada", "latitude": 16.4812, "longitude": 80.6486, "demand": 7.0, "priority": "urgent", "time_window_start": 30, "time_window_end": 140, "service_duration": 15},
+    {"id": "ORD-028", "customer_name": "Guru Nanak Colony Foods", "address": "Guru Nanak Colony, Vijayawada", "latitude": 16.5311, "longitude": 80.6623, "demand": 4.0, "priority": "normal", "time_window_start": 120, "time_window_end": 390, "service_duration": 10},
+    {"id": "ORD-029", "customer_name": "Mangalagiri Arts", "address": "Mangalagiri, Vijayawada", "latitude": 16.4343, "longitude": 80.5688, "demand": 2.0, "priority": "normal", "time_window_start": 90, "time_window_end": 330, "service_duration": 10},
+    {"id": "ORD-030", "customer_name": "Chandralapadu Energy Services", "address": "Chandralapadu, Vijayawada", "latitude": 16.6549, "longitude": 80.5809, "demand": 6.0, "priority": "normal", "time_window_start": 120, "time_window_end": 420, "service_duration": 15}
 ]
 
 def get_scenario_data(scenario_code: str) -> Dict[str, Any]:
@@ -135,10 +135,10 @@ def get_scenario_data(scenario_code: str) -> Dict[str, Any]:
         # Urgent New Order
         urgent_order = {
             "id": "ORD-URGENT-99",
-            "customer_name": "San Francisco General Emergency Lab",
-            "address": "1001 Potrero Ave",
-            "latitude": 37.7558,
-            "longitude": -122.4060,
+            "customer_name": "Vijayawada Emergency Medical Lab",
+            "address": "Benz Circle, Vijayawada",
+            "latitude": 16.4997,
+            "longitude": 80.6570,
             "demand": 4.0,
             "priority": "urgent",
             "time_window_start": 30,

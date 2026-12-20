@@ -36,10 +36,10 @@ class VehicleModel(Base):
     name = Column(String(100), nullable=False)
     vehicle_type = Column(String(50), default="Van") # Electric Van, Diesel Van, Cargo Bike, Light Truck
     capacity = Column(Float, default=50.0) # Max capacity units
-    depot_latitude = Column(Float, default=37.7749) # Starting depot
-    depot_longitude = Column(Float, default=-122.4194)
-    end_depot_latitude = Column(Float, default=37.7749)
-    end_depot_longitude = Column(Float, default=-122.4194)
+    depot_latitude = Column(Float, default=16.5080) # Starting depot
+    depot_longitude = Column(Float, default=80.6188)
+    end_depot_latitude = Column(Float, default=16.5080)
+    end_depot_longitude = Column(Float, default=80.6188)
     shift_start_minute = Column(Integer, default=0) # 08:00
     shift_end_minute = Column(Integer, default=480) # 16:00
     driver_name = Column(String(100), default="Assigned Driver")

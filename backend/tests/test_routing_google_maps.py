@@ -24,7 +24,7 @@ def test_google_routes_matrix_parses_and_caches():
     mock_client.__enter__.return_value.post.return_value = mock_response
 
     locs = [
-        {"id": "DEPOT", "latitude": 37.7749, "longitude": -122.4194},
+        {"id": "DEPOT", "latitude": 16.5080, "longitude": 80.6188},
         {"id": "ORD-1", "latitude": 37.7849, "longitude": -122.4094},
     ]
 
@@ -61,9 +61,9 @@ def test_google_routes_halts_on_429_without_retry_and_falls_back():
 
     with patch.object(settings, "GOOGLE_MAPS_API_KEY", "rate-limited-key"), \
          patch("backend.app.services.routing_adapter.httpx.Client", return_value=mock_client):
-        d1, t1 = adapter.get_distance_and_duration(37.7749, -122.4194, 37.7849, -122.4094)
+        d1, t1 = adapter.get_distance_and_duration(16.5080, 80.6188, 16.5180, 80.6288)
         # Subsequent call with same key must stay latched (no retry)
-        d2, t2 = adapter.get_distance_and_duration(37.7749, -122.4194, 37.7849, -122.4094)
+        d2, t2 = adapter.get_distance_and_duration(16.5080, 80.6188, 16.5180, 80.6288)
 
     assert mock_client.__enter__.return_value.post.call_count == 1
     assert adapter.latched_error and "429" in adapter.latched_error

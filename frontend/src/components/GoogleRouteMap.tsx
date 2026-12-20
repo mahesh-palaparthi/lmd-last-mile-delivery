@@ -19,7 +19,7 @@ const ROUTE_COLORS = [
   '#d68d8d',
 ];
 
-const DEPOT_CENTER = { lat: 37.7749, lng: -122.4194 };
+const DEPOT_CENTER = { lat: 16.5080, lng: 80.6188 };
 
 interface GoogleRouteMapProps {
   apiKey: string;
@@ -256,7 +256,7 @@ export const GoogleRouteMap: React.FC<GoogleRouteMapProps> = ({
               <div className="p-1 text-slate-900">
                 <div className="text-xs font-bold text-rose-600 uppercase">Central Depot</div>
                 <div className="text-sm font-bold">Distribution Hub</div>
-                <div className="text-xs text-slate-600">1000 16th St, San Francisco, CA</div>
+                <div className="text-xs text-slate-600">Benz Circle, Vijayawada, Andhra Pradesh</div>
                 <div className="text-xs mt-1">Active Fleet: {routes.length} Vehicles</div>
               </div>
             </InfoWindow>

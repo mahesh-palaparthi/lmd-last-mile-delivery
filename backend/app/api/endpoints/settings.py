@@ -133,7 +133,7 @@ def get_integration_health(db: Session = Depends(get_db)):
 
     try:
         distance, duration = routing_service.get_distance_and_duration(
-            37.7749, -122.4194, 37.775, -122.418
+            16.5080, 80.6188, 16.5081, 80.6189
         )
         if distance <= 0 or duration <= 0:
             routing_service_status = "UNAVAILABLE"

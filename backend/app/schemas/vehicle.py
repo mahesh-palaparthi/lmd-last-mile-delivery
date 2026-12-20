@@ -7,10 +7,10 @@ class VehicleBase(BaseModel):
     name: str
     vehicle_type: str = "Electric Van"
     capacity: float = 50.0
-    depot_latitude: float = 37.7749
-    depot_longitude: float = -122.4194
-    end_depot_latitude: float = 37.7749
-    end_depot_longitude: float = -122.4194
+    depot_latitude: float = 16.5080
+    depot_longitude: float = 80.6188
+    end_depot_latitude: float = 16.5080
+    end_depot_longitude: float = 80.6188
     shift_start_minute: int = 0
     shift_end_minute: int = 480
     driver_name: str = "John Doe"
